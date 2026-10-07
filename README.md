@@ -17,11 +17,11 @@ Designed and built specifically for technical hiring managers, AI startup founde
 - **In-Depth Case Study Engine (`/projects/[slug]`)**:
   - Dedicated technical routes for all major systems:
     - *SIH26137 Quantum-Inspired Intelligent Traffic Route Optimization Platform* (Eclipse SUMO microscopic simulation, QPSO, QAOA, ALNS, HGS, HiGHS MILP, TraCI 2 Hz socket).
-    - *Bank Issue Intent Classifier* (Banking77, TF-IDF, Logistic Regression, SQLite logging, Vercel/Render deployment).
+    - *Bank Issue Intent Classifier* (Banking77, TF-IDF, Logistic Regression, Stateless Inference, Vercel/Render deployment).
     - *National Aadhaar Governance Risk Dashboard* (1M+ records, Streamlit, Plotly GeoJSON).
     - *LoRA Fine-Tuning with Unsloth* (Qwen2.5-0.5B 4-bit PEFT pipeline).
-    - *Imbalanced Fraud Detection* (SMOTE, precision-recall trade-offs).
-    - *CNN Car Object Detection* (Convolutional vision localization).
+    - *Imbalanced Diagnostic Classification* (Pima Indians Diabetes, SMOTE, precision-recall trade-offs).
+    - *Car Object Detection with YOLOv8* (Automotive localization, Nano vs. Small variants on GPU).
 - **Interactive System Dataflow Taxonomy**:
   - Dynamic pipeline in the Hero section visualizing data ingestion, dynamic graphs, combinatorial optimization, microscopic simulation, and closed-loop feedback telemetry.
 - **Printable Curriculum Vitae (`/resume`)**:
@@ -106,8 +106,8 @@ portfolio/
 
 ### 2. Installation
 ```bash
-git clone https://github.com/Rohitk69992/portfolio.git
-cd portfolio
+git clone https://github.com/Rohitk69992/Portfolio.git
+cd Portfolio
 npm install
 ```
 
@@ -134,7 +134,7 @@ npm run start
 
 ## 🚢 Deployment to Vercel
 
-1. Push your repository to GitHub (`Rohitk69992/portfolio`).
+1. Push your repository to GitHub (`Rohitk69992/Portfolio`).
 2. Go to [Vercel](https://vercel.com) and click **"Add New Project"**.
 3. Import the repository.
 4. Set Framework Preset to **Next.js**.
@@ -149,3 +149,11 @@ npm run start
 - Strict input length checks, email regex validation, and honeypot bot trap on `/api/contact`.
 - In-memory rate limiting preventing denial-of-service spam on API routes.
 - Fully typed interfaces with strict TypeScript (`noImplicitAny`, strict null checks).
+
+---
+
+## Author
+
+**Rohit K.**  
+*AI & Data Science Student*  
+GitHub: [@Rohitk69992](https://github.com/Rohitk69992)
